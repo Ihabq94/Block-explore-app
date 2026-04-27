@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Block Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Block Explorer</h1>
+
+<button id="connectBtn">Connect Wallet</button>
+<p id="account"></p>
+
+<hr>
+
+<p>Check Balance</p>
+<input id="addressInput" placeholder="Enter wallet address">
+<button id="balanceBtn">Get Balance</button>
+<p id="balanceResult"></p>
+
+<hr>
+
+<p>Send ETH</p>
+<input id="toInput" placeholder="Send to address">
+<input id="amountInput" placeholder="Amount in ETH">
+<button id="sendBtn">Send ETH</button>
+<p id="status"></p>
+
+<hr>
+
+<p>Block Info</p>
+<button id="blockBtn">Get Block Number</button>
+<p id="blockResult"></p>
+
+<script src="https://cdn.jsdelivr.net/npm/ethers@5.7.2/dist/ethers.umd.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

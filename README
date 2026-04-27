@@ -1,0 +1,28 @@
+# Block Explorer App
+
+This is a simple frontend application that interacts with the Ethereum Sepolia testnet using MetaMask and Ethers.js.
+
+## Features
+
+- Connect wallet (MetaMask)
+- Get wallet balance
+- Send ETH transactions
+- Get latest block number
+
+## Technologies
+
+- JavaScript (ES6)
+- HTML
+- CSS
+- Ethers.js
+
+## How to run
+
+1. Open index.html in your browser
+2. Connect MetaMask
+3. Use the app features
+
+## Notes
+
+- This app uses the Sepolia test network
+- Make sure MetaMask is installed
